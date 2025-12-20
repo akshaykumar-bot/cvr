@@ -1,1 +1,5 @@
+<<<<<<< .merge_file_inOK6w
 feature b
+=======
+hellow world
+>>>>>>> .merge_file_f4eYSO
